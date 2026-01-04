@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "遗传算法解决单商旅问题/1.0.0": {
+        "runtime": {
+          "遗传算法解决单商旅问题.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "遗传算法解决单商旅问题/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
